@@ -1,0 +1,1 @@
+# smart-hostel-management-system-and-AI-solution-generator-
